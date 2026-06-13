@@ -10,6 +10,10 @@ obj/
 
 # Rider / Resharper (на всякий)
 .idea/
+<<<<<<< HEAD
 *.DotSettings.user
 .env
 .env.*
+=======
+*.DotSettings.user
+>>>>>>> 584b0cffd0c534bd2ab9d3703462d9dec53bbc9b

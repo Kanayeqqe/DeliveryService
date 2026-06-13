@@ -36,7 +36,11 @@ namespace DeliveryService.Utils
             <html>
             <head>
                 <meta charset="utf-8" />
+<<<<<<< HEAD
                 <script src="https://api-maps.yandex.ru/2.1/?apikey={Environment.GetEnvironmentVariable("YANDEX_MAPS_API_KEY")}&lang=ru_RU"></script>
+=======
+                <script src="https://api-maps.yandex.ru/2.1/?apikey=7884a1f6-e701-4ae1-bca9-d35b02adaf1e&lang=ru_RU"></script>
+>>>>>>> 584b0cffd0c534bd2ab9d3703462d9dec53bbc9b
                 <style>
                     html, body, #map {
                         width: 100%;
